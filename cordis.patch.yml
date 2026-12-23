@@ -1,0 +1,14 @@
+- insert:
+    - id: apple-kb-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: apple_kb
+        transport: stdio
+        command: node
+        args:
+          - /Users/moustacher/Documents/deepseek-harness/default-workspace/plugins/dsh-apple-kb/server.mjs
+        env:
+          APPLE_KB_DB: /Users/moustacher/.dsh/apple-kb/apple-kb.sqlite
+        startupTimeoutMs: 15000
+        toolCallTimeoutMs: 30000
+        failOnStartupError: true

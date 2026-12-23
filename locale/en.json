@@ -1,0 +1,4 @@
+{
+  "bundle.name": "Apple AI/ML Knowledge Base",
+  "bundle.description": "Local SQLite FTS5 database for retaining pinned Apple developer docs, snippets, OS/SDK versions, and gotchas across sessions."
+}

@@ -1,0 +1,4 @@
+{
+  "bundle.name": "Apple AI/ML 知识库",
+  "bundle.description": "基于本地 SQLite FTS5 的知识库，用于跨会话留存带 OS/SDK 版本钉扎的 Apple 文档、代码片段与踩坑记录。"
+}
